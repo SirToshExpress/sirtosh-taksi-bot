@@ -12,8 +12,8 @@ from aiogram.utils.keyboard import ReplyKeyboardBuilder, InlineKeyboardBuilder
 # 1. Log yuritish va O'zgaruvchilar
 logging.basicConfig(level=logging.INFO)
 # SIZ BERGAN REAL BOT TOKEN SHU YERGA JOYLASHTIRILDI:
-BOT_TOKEN = "8858307934:AAHlQjO0CMg9q1bTlm1SUKS8vC2GVQ__Nzc" 
-ADMIN_ID = 123456789  # O'zingizning Telegram ID raqamingizni yozing
+BOT_TOKEN = "8858307934:AAF4wpTP7xUhmn56-umg6qghSs_zrP1aC8w" 
+ADMIN_ID = 8316399371  # O'zingizning Telegram ID raqamingizni yozing
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher(storage=MemoryStorage())
